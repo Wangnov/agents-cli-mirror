@@ -1,3 +1,13 @@
+# [已停止维护 / Archived] Agents CLI Mirror
+
+> **停止维护通知**：本仓库与对应的在线镜像服务（`install.agentsmirror.com`、`r2.wangnov-ai.com`）已于 **2026-12-08** 正式停止维护并归档，相关 R2 镜像存储与定时同步流水线已停用。
+>
+> 如需安装 Claude Code 或 Codex CLI，请改用官方安装渠道。桌面端镜像项目 [codex-app-mirror](https://github.com/Wangnov/codex-app-mirror) 与 [claude-app-mirror](https://github.com/Wangnov/claude-app-mirror) 仍正常维护。
+>
+> **Deprecation Notice**: This repository and its mirror endpoints (`install.agentsmirror.com`, `r2.wangnov-ai.com`) were archived and discontinued on **2026-12-08**. Please install Claude Code and Codex CLI directly from their official release channels.
+
+---
+
 # Agents CLI Mirror
 
 Agents CLI Mirror 是 Claude Code 和 Codex CLI 的纯静态镜像。仓库里不再运行自建后端服务，镜像产物由 GitHub Actions 定时生成并上传到对象存储，用户安装时通过 Cloudflare Worker 路由到最快的下载源。
